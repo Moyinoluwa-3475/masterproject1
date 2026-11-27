@@ -17,7 +17,7 @@ pipeline {
             }
         }
         
-        stage('Compile on slave1) {
+        stage('Compile on slave1') {
             agent {
                 label 'slave1'
             }
